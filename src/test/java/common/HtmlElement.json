@@ -1,0 +1,58 @@
+[
+  {
+    "locator": "//a[contains(.,'Log in')]",
+    "target": "<a href='/login' class='ico-login'>Log in</a>"
+  },
+  {
+    "locator": "//input[@id='Email']",
+    "target": "<input autofocus='autofocus' class='email' id='Email' name='Email' type='text' value=''>"
+  },
+  {
+    "locator": "//input[@id='Password']",
+    "target": "<input class='password' id='Password' name='Password' type='password'>"
+  },
+  {
+    "locator": "(//input[@type='submit'])[2]",
+    "target": "<input class='button-1 login-button' type='submit' value='Log in'>"
+  },
+  {
+    "locator": "(//a[contains(.,'Books')])[1]",
+    "target": "<a href='/books'>Books\n        </a>"
+  },
+  {
+    "locator": "(//a[contains(.,'Computers')])[1]",
+    "target": "<a href='/computers'>Computers\n        </a>"
+  },
+  {
+    "locator": "(//a[contains(.,'Electronics')])[1]",
+    "target": "<a href='/electronics'>Electronics\n        </a>"
+  },
+  {
+    "locator": "(//a[contains(.,'Apparel & Shoes')])[1]",
+    "target": "<a href='/apparel-shoes'>Apparel &amp; Shoes\n        </a>"
+  },
+  {
+    "locator": "(//a[contains(.,'Digital downloads')])[1]",
+    "target": "<a href='/digital-downloads'>Digital downloads\n        </a>"
+  },
+  {
+    "locator": "(//a[contains(.,'Jewelry')])[1]",
+    "target": "<a href='/jewelry'>Jewelry\n        </a>"
+  },
+  {
+    "locator": "(//a[contains(.,'Gift Cards')])[1]",
+    "target": "<a href='/gift-cards'>Gift Cards\n        </a>"
+  },
+  {
+    "locator": "//a[contains(.,'Register')]",
+    "target": "<a href='/register' class='ico-register'>Register</a>"
+  },
+  {
+    "locator": "//span[contains(.,'Shopping cart')]",
+    "target": "<span class='cart-label'>Shopping cart</span>"
+  },
+  {
+    "locator": "//span[contains(.,'Wishlist')]",
+    "target": "<span class='cart-label'>Wishlist</span>"
+  }
+]

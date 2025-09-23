@@ -77,4 +77,4 @@ xfce4-terminal --hold -e "bash -c 'cd $APP_DIR && mvn test; exec bash'" &
 # Keep container alive
 # ---------------------------
 echo ">>> Container setup complete. XFCE GUI running via noVNC at http://localhost:6080"
-tail -f /dev/null
+#tail -f /dev/null
